@@ -20,7 +20,8 @@
     "ghcr.io/devcontainers/features/github-cli": {}
   },
 
-  "postCreateCommand": {
+   "postCreateCommand": {
+    "upgrade pretext": "python3 -m pip install pretext==2.59.0",
     "install pandoc": "bash ./.devcontainer/installPandoc.sh",
     "mark repo as safe": "git config --global --add safe.directory $(pwd)"
   },
