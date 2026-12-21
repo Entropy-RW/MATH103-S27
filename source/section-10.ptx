@@ -1,0 +1,95 @@
+<section xml:id="grades">
+  <title>How are our grades calculated?</title>
+
+
+  <p>
+    The grades will <term>tentatively</term> be calculated based on:
+  </p>
+
+  <table xml:id="grade-distribution">
+  <title>Grade Distribution</title>
+
+  <tabular>
+    <row>
+      <cell>Quizzes</cell>
+      <cell>10%</cell>
+    </row>
+    <row>
+      <cell>Active Participation</cell>
+      <cell>10%</cell>
+    </row>
+    <row>
+      <cell>Test 1</cell>
+      <cell>20%</cell>
+    </row>
+    <row>
+      <cell>Test 2</cell>
+      <cell>20%</cell>
+    </row>
+    <row>
+      <cell>Test 3</cell>
+      <cell>20%</cell>
+    </row>
+    <row>
+      <cell>Final Exam</cell>
+      <cell>20%</cell>
+    </row>
+ 
+  </tabular>
+</table>
+
+  <ul>
+    <li>
+      Test 1,
+      <term>Feb 4</term>.
+      Details will be announced in OAKS.
+    </li>
+    <li>
+      Test 2,
+      <term>March 16</term>.
+      Details will be announced in OAKS.
+    </li>
+    <li>
+      Test 3, 
+      <term>April 15</term>.
+      Details will be announced in OAKS.
+    </li>
+    <li>
+      Final, 
+      <term> Tuesday, April 28</term>, 1:00–3:00 PM.
+      (<url href="https://charleston.edu/registrar/calendar/index.php#accordion-c1099df6-9958-4f72-8631-c8ef5a941a8c-1">
+        according to the CofC final schedule
+      </url>).   Details will be announced in OAKS.
+    </li>
+    <li>
+      Quizzes (almost weekly) will be online in OAKS. 
+    </li>
+  </ul>
+
+  <p>
+    The following scale describes the letter-grade assignment:
+  </p>
+
+<table xml:id="grading-scale">
+  <title>Grading Scale</title>
+  <tabular>
+    <row>
+      <cell>Letter Grade</cell>
+      <cell>Percentage Range</cell>
+    </row>
+    <row><cell>A</cell><cell>93–100</cell></row>
+    <row><cell>A−</cell><cell>90–92.99</cell></row>
+    <row><cell>B+</cell><cell>87–89.99</cell></row>
+    <row><cell>B</cell><cell>83–86.99</cell></row>
+    <row><cell>B−</cell><cell>80–82.99</cell></row>
+    <row><cell>C+</cell><cell>77–79.99</cell></row>
+    <row><cell>C</cell><cell>73–76.99</cell></row>
+    <row><cell>C−</cell><cell>70–72.99</cell></row>
+    <row><cell>D+</cell><cell>67–69.99</cell></row>
+    <row><cell>D</cell><cell>63–66.99</cell></row>
+    <row><cell>D−</cell><cell>60–62.99</cell></row>
+    <row><cell>F</cell><cell>0–59.99</cell></row>
+  </tabular>
+</table>
+
+</section>
