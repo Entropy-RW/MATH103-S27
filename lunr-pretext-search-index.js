@@ -163,11 +163,20 @@ var ptx_lunr_docs = [
   "body": "Center for Disability Services\/SNAP "
 },
 {
+  "id": "digital-accessibility",
+  "level": "1",
+  "url": "digital-accessibility.html",
+  "type": "Section",
+  "number": "9",
+  "title": "Digital Accessibility Statement",
+  "body": " Digital Accessibility Statement  If you encounter any accessibility barriers or have difficulty accessing course materials, please contact me promptly so that we can address the issue.  "
+},
+{
   "id": "honor-code",
   "level": "1",
   "url": "honor-code.html",
   "type": "Section",
-  "number": "9",
+  "number": "10",
   "title": "What is the Honor Code and the Code of Conduct?",
   "body": " What is the Honor Code and the Code of Conduct?  We must follow the Honor System of the College of Charleston. I will assume all of us are trustworthy in our interaction with each other and adhere to the College of Charleston academic honor code.  The first victim of violating the honor code is the person who did it by wasting opportunities, time, and resources for learning. The second victims are classmates, by taking away fairness from them. Because of the latter, should a violation of the honor code be discovered, it will be reported.  The Honor Code and the Code of Conduct can be found at this link .   Can I use Artificial Intelligence (AI) to complete my tests, quizzes or assignments?  The short answer is no. Here's why:  AI is an impressive and evolving tool, but it often produces incorrect or misleading information--especially in mathematical subjects. I like to compare AI to a knife: in the hands of a trained surgeon, it can save lives; but in untrained hands, it can cause serious harm. Similarly, AI can be helpful when used with expertise, but it can mislead you if your foundational understanding isn't solid. In this course, we're developing our mathematical skills. At this stage, it's easy to overlook subtle but critical mistakes made by AI. Relying on it to complete your work can undermine your learning and leave gaps in your understanding. Mastery comes from grappling with the material yourself, not from shortcuts that skip the learning process.   "
 },
@@ -176,7 +185,7 @@ var ptx_lunr_docs = [
   "level": "1",
   "url": "success.html",
   "type": "Section",
-  "number": "10",
+  "number": "11",
   "title": "How to succeed in this course?",
   "body": " How to succeed in this course?  My top four pieces of advice to students are as follows:    Believe in yourself! If you face trouble learning a topic, think about your strongest skill. Then think about how you built that skill. That is a recipe for success in learning. I highly recommend A Mind for Numbers by B. Oakley for learning how to learn mathematics.   Ask for help! We must be prepared for each lecture by reviewing recent topics, working through problems, and reading the textbook. The sooner you ask for help, the better the learning experience. Use resources such as the Center for Student Learning .   Time is precious! Let us spend our time learning—learning is earning. We have plenty of time if we add structure to our daily life. Please take advantage of office hours if you need help with time management.   CPH Approximation to Success:  curiosity + patience + hardworking success    "
 },
@@ -185,7 +194,7 @@ var ptx_lunr_docs = [
   "level": "1",
   "url": "grades.html",
   "type": "Section",
-  "number": "11",
+  "number": "12",
   "title": "How are our grades calculated?",
   "body": " How are our grades calculated?  The grades will tentatively be calculated based on:   Grade Distribution    Quizzes  10%    Active Participation  10%    Test 1  20%    Test 2  20%    Test 3  20%    Final Exam  20%      Test 1, Tuesday, February 9 . Details will be announced in OAKS.  Test 2, Tuesday, March 16 . Details will be announced in OAKS.  Test 3, Thursday, April 15 . Details will be announced in OAKS.  Final Exam, Tuesday, May 4 , 10:30 AM–12:30 PM ( according to the CofC final exam schedule ). Details will be announced in OAKS.  Quizzes (almost weekly) will be online in OAKS.   The following scale describes the letter-grade assignment:   Grading Scale    Letter Grade  Percentage Range   A 93–100  A− 90–92.99  B+ 87–89.99  B 83–86.99  B− 80–82.99  C+ 77–79.99  C 73–76.99  C− 70–72.99  D+ 67–69.99  D 63–66.99  D− 60–62.99  F 0–59.99    "
 },
@@ -203,7 +212,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "grades.html#grade-distribution",
   "type": "Table",
-  "number": "11.1",
+  "number": "12.1",
   "title": "Grade Distribution",
   "body": " Grade Distribution    Quizzes  10%    Active Participation  10%    Test 1  20%    Test 2  20%    Test 3  20%    Final Exam  20%    "
 },
@@ -212,27 +221,9 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "grades.html#grading-scale",
   "type": "Table",
-  "number": "11.2",
+  "number": "12.2",
   "title": "Grading Scale",
   "body": " Grading Scale    Letter Grade  Percentage Range   A 93–100  A− 90–92.99  B+ 87–89.99  B 83–86.99  B− 80–82.99  C+ 77–79.99  C 73–76.99  C− 70–72.99  D+ 67–69.99  D 63–66.99  D− 60–62.99  F 0–59.99   "
-},
-{
-  "id": "syllabus-14",
-  "level": "1",
-  "url": "syllabus-14.html",
-  "type": "Section",
-  "number": "12",
-  "title": "What else should we know about the quizzes and exams?",
-  "body": " What else should we know about the quizzes and exams?   Check OAKS frequently for due dates. No separate announcements will be sent for quizzes or tests.  Since each quiz requires only 10–15 minutes to complete and remains available for at least four days before the due date, late submissions will not be accepted .  Makeup exams will only be offered under the most severe circumstances , such as serious illness, family emergencies, quarantine, etc. If you anticipate such an event, please notify me as soon as possible.  I may not provide solutions for quizzes or exams. I encourage you to use office hours to ask your questions.  You might be asked to explain your quizzes or exams in a private office-hours meeting. Your explanation may impact the grading of that assignment.    Active Participation  Ten percent of your grade is based on active participation , which means that you regularly attend lectures, actively engage in class by asking and answering questions, contributing to group work, and following the expectations discussed in . Note that missing four or more unexcused lectures (each lecture is considered as 75 minutes) will result in a zero percent score for this component. The active participation grade is assessed at the instructor’s discretion.   "
-},
-{
-  "id": "syllabus-14-3-2",
-  "level": "2",
-  "url": "syllabus-14.html#syllabus-14-3-2",
-  "type": "Paragraph (with a defined term)",
-  "number": "",
-  "title": "",
-  "body": "active participation four or more unexcused "
 },
 {
   "id": "syllabus-15",
@@ -240,24 +231,42 @@ var ptx_lunr_docs = [
   "url": "syllabus-15.html",
   "type": "Section",
   "number": "13",
-  "title": "What else should we know?",
-  "body": " What else should we know?   Check OAKS frequently for due dates and announcements.  In unpredictable events, lectures may be conducted via Zoom or online. Details will be provided in OAKS.    CofC Evacuation Policy  If the College of Charleston closes and members of the community are evacuated due to inclement weather, students are responsible for taking course materials with them in order to continue with course assignments consistent with instructions provided by faculty. In cases of extended periods of institution-wide closure where students have relocated, instructors may articulate a plan that allows for supplemental academic engagement despite these circumstances.    Attendance Verification  I am required to report attendance verification by noon Jan 23. Students who did not complete My story in OAKS by Jan 21 will be reported as absent , which causes them to be removed from the class roaster.    What are important academic dates?  Please check the Spring 2026 academic calendar here .    Digital Accessibility Syllabus Statement:  Consistent with access for all, this course uses Anthology Ally in OAKS to ensure digital content is as accessible as possible. Captions or transcripts are provided on all videos and audio recordings in the course. If you find online course materials are not meeting your needs, please reach out to me so we can remediate the content to ensure accessibility.    I reserve the right to modify any part of the syllabus as the semester progresses. In that case, I will announce changes in class.   "
+  "title": "What else should we know about the quizzes and exams?",
+  "body": " What else should we know about the quizzes and exams?   Check OAKS frequently for due dates. No separate announcements will be sent for quizzes or tests.  Since each quiz requires only 10–15 minutes to complete and remains available for at least four days before the due date, late submissions will not be accepted .  Makeup exams will only be offered under the most severe circumstances , such as serious illness, family emergencies, quarantine, etc. If you anticipate such an event, please notify me as soon as possible.  I may not provide solutions for quizzes or exams. I encourage you to use office hours to ask your questions.  You might be asked to explain your quizzes or exams in a private office-hours meeting. Your explanation may impact the grading of that assignment.    Active Participation  Ten percent of your grade is based on active participation , which means that you regularly attend lectures, actively engage in class by asking and answering questions, contributing to group work, and following the expectations discussed in . Note that missing four or more unexcused lectures (each lecture is considered as 75 minutes) will result in a zero percent score for this component. The active participation grade is assessed at the instructor’s discretion.   "
 },
 {
-  "id": "syllabus-15-4-2",
+  "id": "syllabus-15-3-2",
   "level": "2",
-  "url": "syllabus-15.html#syllabus-15-4-2",
+  "url": "syllabus-15.html#syllabus-15-3-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "active participation four or more unexcused "
+},
+{
+  "id": "syllabus-16",
+  "level": "1",
+  "url": "syllabus-16.html",
+  "type": "Section",
+  "number": "14",
+  "title": "What else should we know?",
+  "body": " What else should we know?   Check OAKS frequently for due dates and announcements.  In unpredictable events, lectures may be conducted via Zoom or online. Details will be provided in OAKS.    CofC Evacuation Policy  If the College of Charleston closes and members of the community are evacuated due to inclement weather, students are responsible for taking course materials with them in order to continue with course assignments consistent with instructions provided by faculty. In cases of extended periods of institution-wide closure where students have relocated, instructors may articulate a plan that allows for supplemental academic engagement despite these circumstances.    Attendance Verification  I am required to report attendance verification by noon Feb 5. Students who did not complete My story in OAKS by Jan 21 will be reported as absent , which causes them to be removed from the class roaster.    What are important academic dates?  Please check the Spring 2027 academic calendar here .    Digital Accessibility Syllabus Statement:  Consistent with access for all, this course uses Anthology Ally in OAKS to ensure digital content is as accessible as possible. Captions or transcripts are provided on all videos and audio recordings in the course. If you find online course materials are not meeting your needs, please reach out to me so we can remediate the content to ensure accessibility.    I reserve the right to modify any part of the syllabus as the semester progresses. In that case, I will announce changes in class.   "
+},
+{
+  "id": "syllabus-16-4-2",
+  "level": "2",
+  "url": "syllabus-16.html#syllabus-16-4-2",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "absent "
 },
 {
-  "id": "syllabus-15-7",
+  "id": "syllabus-16-7",
   "level": "2",
-  "url": "syllabus-15.html#syllabus-15-7",
+  "url": "syllabus-16.html#syllabus-16-7",
   "type": "Note",
-  "number": "13.1",
+  "number": "14.1",
   "title": "",
   "body": " I reserve the right to modify any part of the syllabus as the semester progresses. In that case, I will announce changes in class.  "
 }
