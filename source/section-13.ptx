@@ -1,10 +1,8 @@
-  <subsection xml:id="digital-accessibility">
-    <title>Digital Accessibility Statement</title>
-    <p>
-      If you encounter any accessibility barriers or have
-      difficulty accessing course materials, please contact me
-      promptly so that we can address the issue.
-    </p>
-  </subsection>
-
+<section xml:id="digital-accessibility">
+  <title>Digital Accessibility Statement</title>
+  <p>
+    If you encounter any accessibility barriers or have
+    difficulty accessing course materials, please contact me
+    promptly so that we can address the issue.
+  </p>
 </section>
